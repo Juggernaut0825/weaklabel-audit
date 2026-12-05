@@ -8,11 +8,16 @@ version = "0.1.0"
 description = "Audit LLM-derived labels with a small, targeted human review, then evaluate a model against them."
 readme = "README.md"
 requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["weak supervision", "label noise", "llm", "evaluation", "mcp", "radiology"]
 dependencies = ["numpy>=1.24", "scipy>=1.10"]
 
 [project.optional-dependencies]
 mcp = ["mcp>=1.2"]
 dev = ["pytest>=7"]
+
+[project.urls]
+Repository = "https://github.com/Juggernaut0825/weaklabel-audit"
 
 [project.scripts]
 weaklabel-audit = "weaklabel_audit.cli:main"
